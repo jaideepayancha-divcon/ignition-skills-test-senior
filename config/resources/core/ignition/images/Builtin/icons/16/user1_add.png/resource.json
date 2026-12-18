@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "user1_add.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-12-18T15:28:00Z"
+    },
+    "size": 449,
+    "lastModificationSignature": "5f54348dbd1b7a03d4a3cb6c5b1c066941f4706487dbeca9c855bca40107661a",
+    "height": 16
+  }
+}

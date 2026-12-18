@@ -1,0 +1,122 @@
+/* Tone system.
+   A dc-tone-* class sets --dc-tone / --dc-tone-bg / --dc-tone-line / --dc-tone-row.
+   Pair it with a class that uses the tone, e.g. "dc-badge dc-tone-s4",
+   "dc-status dc-tone-s1", "dc-icon-box dc-tone-s3", "dc-row-alarm dc-tone-s4".
+   Divcon rule: status is coloured TEXT; an abnormal row gets a tint + 3px left edge. */
+
+.psc-dc-tone-s0    { --dc-tone: var(--dc-s0); --dc-tone-bg: var(--dc-s0-bg); --dc-tone-line: var(--dc-s0-line); --dc-tone-row: transparent; }
+.psc-dc-tone-s1    { --dc-tone: var(--dc-s1); --dc-tone-bg: var(--dc-s1-bg); --dc-tone-line: var(--dc-s1-line); --dc-tone-row: transparent; }
+.psc-dc-tone-s2    { --dc-tone: var(--dc-s2); --dc-tone-bg: var(--dc-s2-bg); --dc-tone-line: var(--dc-s2-line); --dc-tone-row: var(--dc-row-2); }
+.psc-dc-tone-s3    { --dc-tone: var(--dc-s3); --dc-tone-bg: var(--dc-s3-bg); --dc-tone-line: var(--dc-s3-line); --dc-tone-row: var(--dc-row-3); }
+.psc-dc-tone-s4    { --dc-tone: var(--dc-s4); --dc-tone-bg: var(--dc-s4-bg); --dc-tone-line: var(--dc-s4-line); --dc-tone-row: var(--dc-row-4); }
+.psc-dc-tone-s5    { --dc-tone: var(--dc-s5); --dc-tone-bg: var(--dc-s5-bg); --dc-tone-line: var(--dc-s5-line); --dc-tone-row: var(--dc-row-5); }
+.psc-dc-tone-brand { --dc-tone: var(--dc-brand-2); --dc-tone-bg: var(--dc-brand-2-bg); --dc-tone-line: var(--dc-brand-2-line); --dc-tone-row: var(--dc-brand-soft); }
+.psc-dc-tone-info  { --dc-tone: var(--dc-ser-b); --dc-tone-bg: var(--dc-ser-b-bg); --dc-tone-line: var(--dc-ser-b-line); --dc-tone-row: transparent; }
+.psc-dc-tone-muted { --dc-tone: var(--dc-t2); --dc-tone-bg: var(--dc-panel-2); --dc-tone-line: var(--dc-line); --dc-tone-row: transparent; }
+
+/* Severity aliases (alarm priorities) */
+.psc-dc-sev-crit { --dc-tone: var(--dc-s4); --dc-tone-bg: var(--dc-s4-bg); --dc-tone-line: var(--dc-s4-line); --dc-tone-row: var(--dc-row-4); }
+.psc-dc-sev-high { --dc-tone: var(--dc-s3); --dc-tone-bg: var(--dc-s3-bg); --dc-tone-line: var(--dc-s3-line); --dc-tone-row: var(--dc-row-3); }
+.psc-dc-sev-med  { --dc-tone: var(--dc-s2); --dc-tone-bg: var(--dc-s2-bg); --dc-tone-line: var(--dc-s2-line); --dc-tone-row: var(--dc-row-2); }
+.psc-dc-sev-low  { --dc-tone: var(--dc-s0); --dc-tone-bg: var(--dc-s0-bg); --dc-tone-line: var(--dc-s0-line); --dc-tone-row: transparent; }
+.psc-dc-sev-diag { --dc-tone: var(--dc-ser-b); --dc-tone-bg: var(--dc-ser-b-bg); --dc-tone-line: var(--dc-ser-b-line); --dc-tone-row: transparent; }
+
+/* Things that use the tone */
+.psc-dc-text-tone { color: var(--dc-tone, var(--dc-t1)); }
+
+/* Status text with leading dot (Label) */
+.psc-dc-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--dc-tone, var(--dc-t1));
+    font-weight: 500;
+    white-space: nowrap;
+}
+.psc-dc-status::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    flex: none;
+    border-radius: 50%;
+    background: currentColor;
+    box-shadow: 0 0 0 3px var(--dc-tone-bg, transparent);
+}
+
+/* Badge: uppercase pill with dot */
+.psc-dc-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 22px;
+    padding: 0 9px;
+    border-radius: 999px;
+    font: 700 10px/22px var(--dc-sans);
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--dc-tone, var(--dc-t2));
+    background: var(--dc-tone-bg, var(--dc-panel-2));
+    border: 1px solid var(--dc-tone-line, var(--dc-line));
+}
+.psc-dc-badge::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+/* Tag: soft pill, no border */
+.psc-dc-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font: 600 11px/1.4 var(--dc-sans);
+    white-space: nowrap;
+    color: var(--dc-tone, var(--dc-t2));
+    background: var(--dc-tone-bg, var(--dc-panel-2));
+}
+
+/* Chip: count chip (stage counts, filter chips) */
+.psc-dc-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 26px;
+    padding: 0 10px;
+    border-radius: 8px;
+    background: var(--dc-panel-2);
+    border: 1px solid var(--dc-line);
+    font: 400 11.5px/1 var(--dc-sans);
+    color: var(--dc-t2);
+    white-space: nowrap;
+}
+
+/* Abnormal row: tint + 3px left edge in the tone colour */
+.psc-dc-row-alarm {
+    background: var(--dc-tone-row, transparent);
+    box-shadow: inset 3px 0 0 var(--dc-tone, transparent);
+}
+.psc-dc-row-off { color: var(--dc-t3); }
+.psc-dc-row-ack { opacity: 0.6; }
+
+/* Small coloured dot (legend, nav pip) */
+.psc-dc-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex: none;
+    background: var(--dc-tone, var(--dc-s0));
+}
+.psc-dc-pulse {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex: none;
+    background: var(--dc-s1);
+    animation: dc-pulse 2s infinite;
+}
+.psc-dc-spin { animation: dc-spin 1.6s linear infinite; transform-origin: 50% 50%; }

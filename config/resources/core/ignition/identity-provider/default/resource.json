@@ -1,0 +1,18 @@
+{
+  "scope": "A",
+  "description": "Automatically generated Ignition Identity Provider which uses the User Source Profile named \"default\".",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "system-init",
+      "timestamp": "2026-12-18T15:27:50Z"
+    },
+    "uuid": "f5faa600-5f3c-4753-b54d-c03b88dbf00e",
+    "lastModificationSignature": "b0f7aa641ec477f3222a82aa33dc87955dc8f2f9911caeddd625545130f1bfca"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "dataType": "Int4",
+    "defaultValue": 0,
+    "name": "Mode",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Float8",
+    "defaultValue": 1200.0,
+    "name": "Setpoint",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "alarms": [
+      {
+        "ackMode": "Manual",
+        "mode": "AboveValue",
+        "name": "HiHi",
+        "priority": "High",
+        "setpointA": 1600.0
+      }
+    ],
+    "dataType": "Float8",
+    "defaultValue": 1200.5,
+    "name": "Speed",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  }
+]

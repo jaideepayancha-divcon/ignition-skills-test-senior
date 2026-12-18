@@ -1,0 +1,17 @@
+{
+  "base": {
+    "style": {
+      "borderBottomLeftRadius": "999px",
+      "borderBottomRightRadius": "999px",
+      "borderTopLeftRadius": "999px",
+      "borderTopRightRadius": "999px",
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "letterSpacing": "0.06em",
+      "paddingBottom": "3px",
+      "paddingLeft": "10px",
+      "paddingRight": "10px",
+      "paddingTop": "3px"
+    }
+  }
+}

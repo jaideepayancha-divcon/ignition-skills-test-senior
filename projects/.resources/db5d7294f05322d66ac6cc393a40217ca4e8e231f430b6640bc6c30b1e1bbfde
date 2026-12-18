@@ -1,0 +1,9 @@
+{
+  "base": {
+    "style": {
+      "fontFamily": "Consolas, monospace",
+      "fontSize": "34px",
+      "fontWeight": "700"
+    }
+  }
+}

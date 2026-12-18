@@ -1,0 +1,93 @@
+/* Slide-out unit dock, popups / modals, toast, tooltip. */
+
+/* Right-hand unit dock (560px, opens as a cover) */
+.psc-dc-dock {
+    background: var(--dc-panel);
+    border-left: 1px solid var(--dc-line);
+    box-shadow: var(--dc-shadow-dock);
+}
+.psc-dc-dock-header {
+    padding: 16px 18px 12px;
+    gap: 12px;
+    border-bottom: 1px solid var(--dc-line-soft);
+}
+.psc-dc-dock-tabs {
+    padding: 10px 18px;
+    gap: 4px;
+    border-bottom: 1px solid var(--dc-line-soft);
+}
+.psc-dc-dock-body {
+    padding: 14px 18px 22px;
+    gap: 14px;
+}
+.psc-dc-dock-path {
+    font: 500 11px/1.3 var(--dc-mono);
+    color: var(--dc-t3);
+    word-break: break-all;
+}
+
+/* Modal / popup view root */
+.psc-dc-modal {
+    background: var(--dc-panel);
+    border: 1px solid var(--dc-line);
+    border-radius: 16px;
+    box-shadow: var(--dc-shadow-pop);
+    overflow: hidden;
+}
+.psc-dc-modal-header { padding: 18px 20px 6px; gap: 12px; }
+.psc-dc-modal-body { padding: 8px 20px 6px; color: var(--dc-t2); font-size: 13px; }
+.psc-dc-modal-footer { padding: 16px 20px 18px; gap: 8px; justify-content: flex-end; }
+
+/* Faceplate popup (equipment popups): header band + underline tabs */
+.psc-dc-face-header {
+    padding: 12px 16px;
+    gap: 12px;
+    background: var(--dc-card-head);
+    border-bottom: 1px solid var(--dc-line);
+    cursor: move;
+}
+.psc-dc-tab {
+    padding: 10px 2px 8px;
+    margin-right: 18px;
+    border-bottom: 2px solid transparent;
+    font: 500 12.5px/1.2 var(--dc-sans);
+    color: var(--dc-t2);
+    cursor: pointer;
+    white-space: nowrap;
+}
+.psc-dc-tab:hover { color: var(--dc-t1); }
+.psc-dc-tab-on {
+    color: var(--dc-t1);
+    border-bottom-color: var(--dc-brand-2);
+    font-weight: 600;
+}
+
+/* Toast */
+.psc-dc-toast {
+    padding: 12px 16px;
+    gap: 10px;
+    border-radius: 12px;
+    background: var(--dc-panel);
+    border: 1px solid var(--dc-line);
+    box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.6);
+    font: 400 12.5px/1.3 var(--dc-sans);
+    animation: dc-in 0.25s ease;
+}
+
+/* Tooltip-like floating panel */
+.psc-dc-tip {
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: var(--dc-panel);
+    border: 1px solid var(--dc-line);
+    box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.5);
+    font: 400 11.5px/1.3 var(--dc-sans);
+    white-space: nowrap;
+}
+
+/* Scrim (full-size container behind a cover) */
+.psc-dc-scrim {
+    background: var(--dc-scrim);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+}

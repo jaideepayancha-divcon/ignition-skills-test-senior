@@ -1,0 +1,160 @@
+/* Surfaces: page, cards, rows, icon boxes.
+   Use in props.style.classes, e.g. "dc-card dc-clickable".
+   Perspective prefixes each class with psc-, so "dc-card" matches .psc-dc-card. */
+
+/* Page background with the soft brand glow (use on a view's root container) */
+.psc-dc-page {
+    background:
+        radial-gradient(1200px 500px at 85% -10%, var(--dc-glow-a), transparent 60%),
+        radial-gradient(900px 500px at -10% 110%, var(--dc-glow-b), transparent 60%),
+        var(--dc-bg);
+}
+.psc-dc-surface { background: var(--dc-bg); }
+
+/* Card */
+.psc-dc-card {
+    background: linear-gradient(180deg, var(--dc-card-hi), transparent 40%), var(--dc-panel);
+    border: 1px solid var(--dc-line);
+    border-radius: var(--dc-r);
+    box-shadow: var(--dc-shadow);
+    overflow: hidden;
+}
+.psc-dc-card-flat {
+    background: var(--dc-panel);
+    border: 1px solid var(--dc-line);
+    border-radius: var(--dc-r);
+    overflow: hidden;
+}
+.psc-dc-card-header {
+    padding: 14px 16px 12px;
+    border-bottom: 1px solid var(--dc-line-soft);
+    gap: 10px;
+}
+.psc-dc-card-header-band {
+    padding: 7px 14px 6px;
+    background: var(--dc-card-head);
+    border-bottom: 1px solid var(--dc-line-soft);
+    gap: 8px;
+}
+.psc-dc-card-body { padding: 14px 16px; }
+.psc-dc-card-footer {
+    padding: 10px 16px;
+    border-top: 1px solid var(--dc-line-soft);
+    font-size: 11.5px;
+    color: var(--dc-t3);
+}
+
+/* Inset panel (cards inside cards, compare columns, popup sections) */
+.psc-dc-inset {
+    background: var(--dc-panel-2);
+    border: 1px solid var(--dc-line);
+    border-radius: 12px;
+}
+/* Recessed drawer (expanded table row) */
+.psc-dc-recess {
+    background: var(--dc-xp-bg);
+    box-shadow: var(--dc-recess);
+}
+
+/* KPI tile = card + padding */
+.psc-dc-kpi {
+    background: linear-gradient(180deg, var(--dc-card-hi), transparent 40%), var(--dc-panel);
+    border: 1px solid var(--dc-line);
+    border-radius: var(--dc-r);
+    box-shadow: var(--dc-shadow);
+    padding: 15px 16px 14px;
+    gap: 6px;
+}
+.psc-dc-kpi-sm {
+    background: var(--dc-panel);
+    border: 1px solid var(--dc-line);
+    border-radius: var(--dc-r);
+    box-shadow: var(--dc-shadow);
+    padding: 10px 14px;
+    gap: 2px;
+}
+
+/* List row (key/value rows, equipment rows, alarm rows) */
+.psc-dc-row {
+    padding: 9px 16px;
+    border-top: 1px solid var(--dc-line-soft);
+    gap: 10px;
+}
+.psc-dc-row:first-child { border-top: 0; }
+.psc-dc-row-lg {
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--dc-line-soft);
+    gap: 12px;
+}
+.psc-dc-row-lg:last-child { border-bottom: 0; }
+.psc-dc-divider-top { border-top: 1px solid var(--dc-line-soft); }
+.psc-dc-divider-bottom { border-bottom: 1px solid var(--dc-line-soft); }
+.psc-dc-divider-right { border-right: 1px solid var(--dc-line-soft); }
+
+/* Interaction */
+.psc-dc-hover { transition: background-color 0.12s; }
+.psc-dc-hover:hover { background-color: var(--dc-hover); }
+.psc-dc-clickable {
+    cursor: pointer;
+    transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+.psc-dc-clickable:hover {
+    transform: translateY(-2px);
+    border-color: var(--dc-brand-2-line);
+}
+.psc-dc-selected {
+    border-color: var(--dc-brand-2) !important;
+    box-shadow: 0 0 0 1px var(--dc-brand-2), var(--dc-shadow);
+}
+.psc-dc-disabled { opacity: 0.4; pointer-events: none; }
+.psc-dc-fade-in { animation: dc-in 0.28s ease; }
+
+/* Icon boxes (put an Icon inside a 30/38/46px container, or class the Icon itself) */
+.psc-dc-icon-box,
+.psc-dc-icon-box-lg,
+.psc-dc-icon-box-xl {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    color: var(--dc-tone, var(--dc-brand-2));
+    fill: var(--dc-tone, var(--dc-brand-2));
+    background: var(--dc-tone-bg, var(--dc-brand-soft));
+}
+.psc-dc-icon-box    { border-radius: 9px; }
+.psc-dc-icon-box-lg { border-radius: 11px; box-shadow: inset 0 0 0 1px var(--dc-tone-line, var(--dc-brand-2-line)); }
+.psc-dc-icon-box-xl { border-radius: 13px; }
+.psc-dc-icon-box-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    border-radius: 11px;
+    color: #FFFFFF;
+    fill: #FFFFFF;
+    background: var(--dc-brand-grad);
+    box-shadow: var(--dc-brand-glow);
+}
+
+/* Bars / meters */
+.psc-dc-track {
+    background: var(--dc-panel-2);
+    border-radius: 5px;
+    overflow: hidden;
+}
+.psc-dc-fill {
+    background: var(--dc-tone, var(--dc-s1));
+    border-radius: 5px;
+    transition: width 0.4s;
+}
+.psc-dc-cell {
+    background: var(--dc-line);
+    border-radius: 3px;
+}
+
+/* Empty / pending placeholder */
+.psc-dc-empty {
+    color: var(--dc-t3);
+    text-align: center;
+    padding: 28px;
+}

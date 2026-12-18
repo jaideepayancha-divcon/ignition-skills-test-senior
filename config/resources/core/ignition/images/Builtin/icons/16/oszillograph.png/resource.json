@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "oszillograph.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-12-18T15:28:00Z"
+    },
+    "size": 422,
+    "lastModificationSignature": "81c6b1725a80d69c4eac8d474724429f6f20a2a9c7d03b934c3e1ea07b696c98",
+    "height": 16
+  }
+}

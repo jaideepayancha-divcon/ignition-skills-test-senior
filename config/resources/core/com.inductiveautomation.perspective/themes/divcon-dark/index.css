@@ -1,0 +1,17 @@
+/* divcon-dark
+   1. Ignition's built-in dark theme (every stock component style)
+   2. Divcon palette + Ignition variable overrides (wins over 1)
+   3. Divcon fonts, globals and dc-* style classes */
+@import "../dark/index.css";
+@import "./variables.css";
+@import "./fonts.css";
+@import "./globals.css";
+@import "./classes/surfaces.css";
+@import "./classes/text.css";
+@import "./classes/tone.css";
+@import "./classes/controls.css";
+@import "./classes/fields.css";
+@import "./classes/table.css";
+@import "./classes/nav.css";
+@import "./classes/bar.css";
+@import "./classes/overlay.css";

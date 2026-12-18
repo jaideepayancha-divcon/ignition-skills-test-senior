@@ -1,0 +1,163 @@
+/* Left navigation dock (nav style v2: flat list, line icons, tinted active pill). */
+
+.psc-dc-nav {
+    background: var(--dc-nav-bg);
+    border-right: 1px solid var(--dc-nav-line);
+    color: var(--dc-nav-text);
+}
+.psc-dc-nav-brand {
+    padding: 16px 16px 14px;
+    gap: 11px;
+    border-bottom: 1px solid var(--dc-nav-line);
+}
+.psc-dc-nav-brand-name {
+    font: 700 16px/1.2 var(--dc-sans);
+    letter-spacing: -0.2px;
+    text-transform: lowercase;
+    color: var(--dc-nav-strong);
+    white-space: nowrap;
+}
+.psc-dc-nav-brand-sub {
+    font: 400 11px/1.3 var(--dc-sans);
+    color: var(--dc-nav-sub);
+    white-space: nowrap;
+}
+.psc-dc-nav-list { padding: 8px 12px; }
+
+.psc-dc-nav-section {
+    padding: 16px 10px 6px;
+    font: 500 11.5px/1.2 var(--dc-sans);
+    color: var(--dc-nav-section);
+    white-space: nowrap;
+}
+
+/* Nav item: flex row (icon + label [+ badge/chevron]) */
+.psc-dc-nav-item {
+    gap: 14px;
+    padding: 8px 12px;
+    margin: 2px 0;
+    border-radius: 8px;
+    color: var(--dc-nav-text);
+    fill: var(--dc-nav-text);
+    font: 500 14px/1.2 var(--dc-sans);
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+}
+.psc-dc-nav-item:hover {
+    background: var(--dc-nav-hover);
+    color: var(--dc-nav-strong);
+    fill: var(--dc-nav-strong);
+}
+.psc-dc-nav-item-on,
+.psc-dc-nav-item-on:hover {
+    background: var(--dc-nav-act-bg);
+    color: var(--dc-nav-act-fg);
+    fill: var(--dc-nav-act-fg);
+}
+.psc-dc-nav-item-disabled,
+.psc-dc-nav-item-disabled:hover {
+    background: none;
+    color: var(--dc-nav-text);
+    opacity: 0.55;
+    cursor: default;
+}
+/* Collapsed rail: centre the icon */
+.psc-dc-nav-item-mini { justify-content: center; padding: 9px 0; }
+
+/* Group header label: title + small subtitle */
+.psc-dc-nav-group-sub {
+    font: 400 11px/1.2 var(--dc-sans);
+    color: var(--dc-nav-sub);
+}
+
+/* Children of an open group */
+.psc-dc-nav-children { margin: 0 0 6px 34px; }
+.psc-dc-nav-sub-header {
+    padding: 10px 10px 3px;
+    font: 700 11px/1.2 var(--dc-sans);
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--dc-nav-strong);
+    white-space: nowrap;
+}
+.psc-dc-nav-sub {
+    padding: 5px 10px;
+    border-radius: 8px;
+    font: 400 13px/1.2 var(--dc-sans);
+    color: var(--dc-nav-sub);
+    white-space: nowrap;
+    cursor: pointer;
+}
+.psc-dc-nav-sub:hover { background: var(--dc-nav-hover); color: var(--dc-nav-strong); }
+.psc-dc-nav-sub-on,
+.psc-dc-nav-sub-on:hover {
+    background: var(--dc-nav-act-bg);
+    color: var(--dc-nav-act-fg);
+    font-weight: 500;
+}
+
+/* Counters + pills */
+.psc-dc-nav-badge {
+    min-width: 20px;
+    height: 20px;
+    padding: 0 6px;
+    border-radius: 10px;
+    background: var(--dc-badge-red);
+    color: #FFFFFF;
+    font: 600 10.5px/20px var(--dc-sans);
+    text-align: center;
+    justify-content: center;
+}
+.psc-dc-nav-pending {
+    padding: 1px 5px;
+    border: 1px solid var(--dc-nav-line);
+    border-radius: 5px;
+    font: 600 9px/1.3 var(--dc-sans);
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--dc-nav-section);
+}
+
+/* Footer: gateway health block + collapse button */
+.psc-dc-nav-footer {
+    padding: 12px;
+    gap: 10px;
+    border-top: 1px solid var(--dc-nav-line);
+}
+.psc-dc-nav-health {
+    padding: 10px 12px;
+    border: 1px solid var(--dc-nav-line);
+    border-radius: 12px;
+    color: var(--dc-nav-text);
+    font: 400 11.5px/1.3 var(--dc-sans);
+}
+.psc-dc-nav-health-value {
+    font: 600 11.5px/1.3 var(--dc-sans);
+    color: var(--dc-nav-strong);
+    text-align: right;
+}
+.psc-dc-nav-btn {
+    height: 34px;
+    gap: 7px;
+    border-radius: 9px !important;
+    border: 1px solid var(--dc-nav-line) !important;
+    background: transparent !important;
+    color: var(--dc-nav-text) !important;
+    fill: var(--dc-nav-text) !important;
+    font: 500 12px/1 var(--dc-sans) !important;
+    box-shadow: none !important;
+}
+.psc-dc-nav-btn:hover {
+    background: var(--dc-nav-hover) !important;
+    color: var(--dc-nav-strong) !important;
+    fill: var(--dc-nav-strong) !important;
+}
+
+/* Divcon logo mark container */
+.psc-dc-brand-mark {
+    width: 36px;
+    height: 36px;
+    flex: none;
+    box-shadow: 0 6px 18px -8px rgba(151, 127, 253, 0.55);
+}

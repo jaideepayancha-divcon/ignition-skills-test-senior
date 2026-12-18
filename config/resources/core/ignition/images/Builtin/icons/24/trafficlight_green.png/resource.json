@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "trafficlight_green.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-12-18T15:27:59Z"
+    },
+    "size": 592,
+    "lastModificationSignature": "95c2a4188b8b13ffbe2ed7177144147a523a362e29a40e1c6308f169655da9cb",
+    "height": 24
+  }
+}

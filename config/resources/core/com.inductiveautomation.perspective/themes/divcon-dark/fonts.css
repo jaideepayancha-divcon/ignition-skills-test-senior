@@ -1,0 +1,42 @@
+/* Fonts
+   Inter is bundled (fonts/, SIL OFL 1.1, Latin subset) so text renders offline.
+   JetBrains Mono loads from Google Fonts when the client has internet; offline it
+   falls back to Consolas / the system monospace. To bundle it too, drop
+   JetBrainsMono-Medium/SemiBold/Bold.woff2 into fonts/, add them to resource.json
+   and uncomment the block at the bottom. */
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&display=swap");
+
+@font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("./fonts/Inter-Regular.woff") format("woff");
+}
+@font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url("./fonts/Inter-Medium.woff") format("woff");
+}
+@font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url("./fonts/Inter-SemiBold.woff") format("woff");
+}
+@font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("./fonts/Inter-Bold.woff") format("woff");
+}
+
+/*
+@font-face { font-family: "JetBrains Mono"; font-weight: 500; font-display: swap; src: url("./fonts/JetBrainsMono-Medium.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 600; font-display: swap; src: url("./fonts/JetBrainsMono-SemiBold.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 700; font-display: swap; src: url("./fonts/JetBrainsMono-Bold.woff2") format("woff2"); }
+*/

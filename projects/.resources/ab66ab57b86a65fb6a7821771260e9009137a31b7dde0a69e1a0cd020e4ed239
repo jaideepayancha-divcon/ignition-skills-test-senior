@@ -1,0 +1,331 @@
+{
+  "custom": {
+    "selectedPump": "[default]Interview/Pump01"
+  },
+  "params": {},
+  "propConfig": {
+    "params.feature": {
+      "paramDirection": "input"
+    },
+    "params.key": {
+      "paramDirection": "input"
+    },
+    "params.tier1": {
+      "paramDirection": "input"
+    },
+    "params.tier2": {
+      "paramDirection": "input"
+    }
+  },
+  "props": {
+    "defaultSize": {
+      "width": 1047
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "meta": {
+          "name": "Title"
+        },
+        "position": {
+          "basis": "56px",
+          "shrink": 0
+        },
+        "props": {
+          "params": {
+            "icon": "home",
+            "text": "Home"
+          },
+          "path": "Page/Embedded/Title"
+        },
+        "type": "ia.display.view"
+      },
+      {
+        "children": [
+          {
+            "meta": {
+              "name": "FlexRepeater"
+            },
+            "position": {
+              "shrink": 0
+            },
+            "props": {
+              "elementStyle": {
+                "margin": "10px"
+              },
+              "instances": [
+                {
+                  "basePath": "[default]Interview/Pump01",
+                  "instancePosition": {},
+                  "instanceStyle": {
+                    "classes": ""
+                  },
+                  "title": "Pump 01"
+                },
+                {
+                  "basePath": "[default]Interview/Pump02",
+                  "instancePosition": {},
+                  "instanceStyle": {
+                    "classes": ""
+                  },
+                  "title": "Pump 02"
+                },
+                {
+                  "basepath": "[default]Interview/Pump03",
+                  "instancePosition": {},
+                  "instanceStyle": {
+                    "classes": ""
+                  },
+                  "title": "Pump 03"
+                }
+              ],
+              "path": "Page/Embedded/TagCard",
+              "useDefaultViewHeight": false,
+              "useDefaultViewWidth": false,
+              "wrap": "wrap"
+            },
+            "type": "ia.display.flex-repeater"
+          },
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "PanelTitle"
+                },
+                "position": {
+                  "basis": "32px",
+                  "shrink": 0
+                },
+                "props": {
+                  "style": {
+                    "classes": "Interview/CardTitle"
+                  },
+                  "text": "Setpoint Control"
+                },
+                "type": "ia.display.label"
+              },
+              {
+                "meta": {
+                  "name": "PumpSelect"
+                },
+                "position": {
+                  "basis": "40px",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.value": {
+                    "binding": {
+                      "config": {
+                        "path": "view.custom.selectedPump"
+                      },
+                      "type": "property"
+                    }
+                  }
+                },
+                "props": {
+                  "options": [
+                    {
+                      "label": "Pump 01",
+                      "value": "[default]Interview/Pump01"
+                    },
+                    {
+                      "label": "Pump 02",
+                      "value": "[default]Interview/Pump02"
+                    },
+                    {
+                      "label": "Pump 03",
+                      "value": "[default]Interview/Pump03"
+                    }
+                  ],
+                  "style": {
+                    "classes": "Interview/Input"
+                  }
+                },
+                "type": "ia.input.dropdown"
+              },
+              {
+                "children": [
+                  {
+                    "meta": {
+                      "name": "LiveCaption"
+                    },
+                    "position": {
+                      "basis": "110px",
+                      "shrink": 0
+                    },
+                    "props": {
+                      "style": {
+                        "classes": "Interview/Caption"
+                      },
+                      "text": "Live speed"
+                    },
+                    "type": "ia.display.label"
+                  },
+                  {
+                    "meta": {
+                      "name": "LiveSpeed"
+                    },
+                    "position": {
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "config": {
+                            "mode": "indirect",
+                            "references": {
+                              "sel": "{view.custom.selectedPump}"
+                            },
+                            "tagPath": "{sel}/Speed"
+                          },
+                          "type": "tag"
+                        }
+                      }
+                    },
+                    "props": {
+                      "style": {
+                        "classes": "Interview/Mono"
+                      }
+                    },
+                    "type": "ia.display.label"
+                  }
+                ],
+                "meta": {
+                  "name": "LiveRow"
+                },
+                "position": {
+                  "basis": "32px",
+                  "shrink": 0
+                },
+                "props": {
+                  "alignItems": "center"
+                },
+                "type": "ia.container.flex"
+              },
+              {
+                "meta": {
+                  "name": "SetpointInput"
+                },
+                "position": {
+                  "basis": "40px",
+                  "shrink": 0
+                },
+                "props": {
+                  "inputBounds": {
+                    "max": 1800,
+                    "min": 0
+                  },
+                  "style": {
+                    "classes": "Interview/Input"
+                  },
+                  "value": 1000
+                },
+                "type": "ia.input.numeric-entry-field"
+              },
+              {
+                "events": {
+                  "component": {
+                    "onActionPerformed": {
+                      "config": {
+                        "script": "\tpath \u003d self.view.custom.selectedPump + \"/Setpoint\"\n\tsp \u003d self.getSibling(\"SetpointInput\").props.value\n\tresult \u003d system.tag.writeBlocking(path, sp)\n\tself.getSibling(\"Result\").props.text \u003d \"Write result: \" + result"
+                      },
+                      "scope": "G",
+                      "type": "script"
+                    }
+                  }
+                },
+                "meta": {
+                  "name": "WriteButton"
+                },
+                "position": {
+                  "basis": "40px",
+                  "shrink": 0
+                },
+                "props": {
+                  "style": {
+                    "classes": "Interview/Button"
+                  },
+                  "text": "Write Setpoint"
+                },
+                "type": "ia.input.button"
+              },
+              {
+                "meta": {
+                  "name": "Result"
+                },
+                "position": {
+                  "grow": 1
+                },
+                "props": {
+                  "style": {
+                    "classes": "Interview/Small"
+                  },
+                  "text": [
+                    "W",
+                    "r",
+                    "i",
+                    "t",
+                    "e",
+                    " ",
+                    "r",
+                    "e",
+                    "s",
+                    "u",
+                    "l",
+                    "t",
+                    ":",
+                    " ",
+                    "Good"
+                  ]
+                },
+                "type": "ia.display.label"
+              }
+            ],
+            "meta": {
+              "name": "ControlPanel"
+            },
+            "position": {
+              "height": "320px",
+              "shrink": 0,
+              "width": "320px"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "classes": "Interview/Card",
+                "margin": "8px",
+                "padding": "16px"
+              }
+            },
+            "type": "ia.container.flex"
+          }
+        ],
+        "meta": {
+          "name": "Body"
+        },
+        "position": {
+          "grow": 1
+        },
+        "props": {
+          "alignContent": "flex-start",
+          "style": {
+            "padding": "8px"
+          },
+          "wrap": "wrap"
+        },
+        "type": "ia.container.flex"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "classes": "Page/Page"
+      }
+    },
+    "type": "ia.container.flex"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "A",
+  "description": "This user source profile was automatically created during a startup",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json",
+    "users.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "unknown",
+      "timestamp": "2026-12-18T16:04:30Z"
+    },
+    "uuid": "62a12a4c-5768-41af-afd2-b982b78f647e",
+    "lastModificationSignature": "a77c31736d99de2c49d631c24c7d5289b668809b695a4f5e4cfaf5c7d28c95e6"
+  }
+}

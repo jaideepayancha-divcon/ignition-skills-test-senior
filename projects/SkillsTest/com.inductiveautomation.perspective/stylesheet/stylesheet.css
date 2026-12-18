@@ -1,0 +1,19 @@
+/* SkillsTest interview stylesheet. Applied via class names without the psc- prefix,
+   e.g. "interview-hover" in a component's style classes. */
+
+.psc-interview-hover {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.psc-interview-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes interview-pulse {
+  0%   { opacity: 1; }
+  50%  { opacity: 0.45; }
+  100% { opacity: 1; }
+}
+.psc-interview-pulse {
+  animation: interview-pulse 1.2s ease-in-out infinite;
+}

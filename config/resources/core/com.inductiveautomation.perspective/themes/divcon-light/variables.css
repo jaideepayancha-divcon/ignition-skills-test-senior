@@ -1,0 +1,195 @@
+/* divcon-light - variables
+   Divcon tokens (--dc-*) come straight from Divcon_Core_HMI.html; the Ignition
+   variables below them are re-pointed at those tokens so stock components match.
+   Loaded after ../light/index.css, so everything here wins. */
+
+:root {
+    /* Surfaces */
+    --dc-bg: #EEF0F5;
+    --dc-panel: #FFFFFF;
+    --dc-panel-2: #F5F6F9;
+    --dc-head: #E9EBF1;
+    --dc-rail: #FFFFFF;
+    --dc-card-head: #F0F2F6;
+    --dc-row-0: #F2F3F6;
+    --dc-xp-bg: #F1F2F7;
+
+    /* Lines */
+    --dc-line: #DCE0E8;
+    --dc-line-soft: #E9ECF2;
+    --dc-zebra: #F7F8FB;
+    --dc-hover: #EEF1F8;
+    --dc-gridline: #E8EBF1;
+
+    /* Text */
+    --dc-t1: #191C25;
+    --dc-t2: #2B2B2E;
+    --dc-t3: #B1B1B1;
+    --dc-th: #3F455A;
+    --dc-thbg: #F1F3F7;
+    --dc-off: #9AA0AE;
+
+    /* Brand */
+    --dc-brand: #4F42C4;
+    --dc-brand-2: #6C5FD8;
+    --dc-brand-dim: #E9E7FA;
+
+    /* Status: s0 off/neutral, s1 normal, s2 warning, s3 high, s4 critical, s5 stale/comm */
+    --dc-s0: #626979;
+    --dc-s1: #1B7F45;
+    --dc-s2: #8A5D00;
+    --dc-s3: #A8500F;
+    --dc-s4: #BE1F26;
+    --dc-s5: #5B3FA0;
+
+    /* Abnormal row tints */
+    --dc-row-2: #FCF4E1;
+    --dc-row-3: #FDEFE3;
+    --dc-row-4: #FCE9E9;
+    --dc-row-5: #F0ECFA;
+
+    /* Chart series */
+    --dc-ser-g: #0E8FA3;
+    --dc-ser-b: #2C6FBF;
+    --dc-ser-a: #4E6A8F;
+    --dc-ser-o: #C2186B;
+    --dc-ser-r: #BE1F26;
+    --dc-ser-p: #5B6E91;
+    --dc-ser-n: #626979;
+    --dc-spk: #2C6FBF;
+
+    /* Value fields */
+    --dc-field-writable: #6C5FD8;
+    --dc-field-pending: #8A5D00;
+
+    /* Electrical one-line (closed/energized = red, open = green) */
+    --dc-elec-on: #C9302C;
+    --dc-elec-off: #16884A;
+    --dc-elec-unk: #A88400;
+    --dc-elec-cl: #6B3FC2;
+    --dc-elec-alm: #B84A00;
+
+    /* Navigation dock */
+    --dc-nav-bg: #F6F7FA;
+    --dc-nav-bg-2: #F6F7FA;
+    --dc-nav-line: #E4E7EE;
+    --dc-nav-text: #2B3242;
+    --dc-nav-sub: #6B7387;
+    --dc-nav-section: #7A8296;
+    --dc-nav-hover: #ECEFF5;
+    --dc-nav-active: #E4E9F7;
+    --dc-nav-accent: #8C82F0;
+    --dc-nav-act-bg: #E3E9F8;
+    --dc-nav-act-fg: #3D6FD8;
+    --dc-nav-strong: #1E2433;
+
+    /* Top bar (stays dark in both themes) */
+    --dc-bar-bg: rgba(11, 13, 19, 0.86);
+    --dc-bar-line: #232A3A;
+    --dc-bar-chip: #161B26;
+    --dc-bar-text: #B9C0D2;
+    --dc-bar-strong: #F2F4F8;
+    --dc-bar-muted: #9099AE;
+
+    /* Effects */
+    --dc-glow-a: rgba(108, 95, 216, 0.10);
+    --dc-glow-b: rgba(44, 111, 191, 0.06);
+    --dc-card-hi: rgba(255, 255, 255, 0);
+    --dc-shadow: 0 1px 2px rgba(20, 24, 40, 0.05), 0 10px 28px -14px rgba(20, 24, 40, 0.18);
+    --dc-shadow-pop: 0 30px 80px -20px rgba(20, 24, 40, 0.35);
+    --dc-shadow-dock: -30px 0 60px -20px rgba(20, 24, 40, 0.25);
+    --dc-recess: inset 0 10px 12px -10px rgba(20, 24, 40, 0.18);
+    --dc-scrim: rgba(20, 24, 40, 0.35);
+
+    /* Tone tints (replaces color-mix() in the HTML: -bg = 14%, -line = 35%) */
+    --dc-s0-bg: rgba(98, 105, 121, 0.14);
+    --dc-s0-line: rgba(98, 105, 121, 0.35);
+    --dc-s1-bg: rgba(27, 127, 69, 0.14);
+    --dc-s1-line: rgba(27, 127, 69, 0.35);
+    --dc-s2-bg: rgba(138, 93, 0, 0.14);
+    --dc-s2-line: rgba(138, 93, 0, 0.35);
+    --dc-s3-bg: rgba(168, 80, 15, 0.14);
+    --dc-s3-line: rgba(168, 80, 15, 0.35);
+    --dc-s4-bg: rgba(190, 31, 38, 0.14);
+    --dc-s4-line: rgba(190, 31, 38, 0.35);
+    --dc-s5-bg: rgba(91, 63, 160, 0.14);
+    --dc-s5-line: rgba(91, 63, 160, 0.35);
+    --dc-brand-2-bg: rgba(108, 95, 216, 0.14);
+    --dc-brand-2-line: rgba(108, 95, 216, 0.35);
+    --dc-ser-b-bg: rgba(44, 111, 191, 0.14);
+    --dc-ser-b-line: rgba(44, 111, 191, 0.35);
+    --dc-ser-g-bg: rgba(14, 143, 163, 0.14);
+    --dc-ser-g-line: rgba(14, 143, 163, 0.35);
+    --dc-brand-soft: rgba(79, 66, 196, 0.1);
+
+    /* Fixed brand pieces (same in both themes) */
+    --dc-brand-grad: linear-gradient(135deg, #6C5CE7, #4F7FEA);
+    --dc-brand-glow: 0 8px 20px -10px rgba(108, 92, 231, 0.9);
+    --dc-badge-red: #D8343B;
+    --dc-crit-bg: #2C1418;
+    --dc-crit-line: #5C2A2E;
+    --dc-crit-text: #FFD9D6;
+    --dc-crit-icon: #FF7A70;
+
+    /* Type + shape */
+    --dc-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --dc-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --dc-r: 14px;
+    --dc-r-sm: 10px;
+    --dc-r-btn: 9px;
+    --dc-gap: 16px;
+
+    /* ---------------- Ignition theme variables ---------------- */
+    /* Neutrals */
+    --neutral-10: #F5F6F9;
+    --neutral-20: #EEF0F5;
+    --neutral-30: #DCE0E8;
+    --neutral-40: #B8BFCC;
+    --neutral-50: #9AA0AE;
+    --neutral-60: #7A8296;
+    --neutral-70: #626979;
+    --neutral-80: #3F455A;
+    --neutral-90: #2B3242;
+    --neutral-100: #191C25;
+
+    /* Call to action */
+    --callToAction: var(--dc-brand);
+    --callToAction--hover: var(--dc-brand-2);
+    --callToAction--active: var(--dc-brand);
+    --callToAction--disabled: var(--dc-brand-dim);
+    --callToActionHighlight: var(--dc-brand-soft);
+
+    /* Containers, borders, labels, icons, inputs */
+    --containerRoot: var(--dc-bg);
+    --container: var(--dc-panel);
+    --border: var(--dc-line);
+    --border--disabled: var(--dc-line-soft);
+    --label: var(--dc-t1);
+    --label--disabled: var(--dc-t3);
+    --icon: var(--dc-t2);
+    --icon--hover: var(--dc-t1);
+    --icon--selected: var(--dc-brand-2);
+    --icon--disabled: var(--dc-t3);
+    --input: var(--dc-panel-2);
+    --input--disabled: var(--dc-head);
+
+    /* Feedback */
+    --error: var(--dc-s4);
+    --warning: var(--dc-s2);
+    --info: var(--dc-ser-b);
+    --success: var(--dc-s1);
+
+    /* Qualitative chart palette */
+    --qual-1: var(--dc-ser-b);
+    --qual-2: var(--dc-ser-g);
+    --qual-3: var(--dc-s2);
+    --qual-4: var(--dc-ser-o);
+    --qual-5: var(--dc-s1);
+    --qual-6: var(--dc-s5);
+    --qual-7: var(--dc-s3);
+    --qual-8: var(--dc-ser-a);
+    --qual-9: var(--dc-ser-p);
+    --qual-10: var(--dc-ser-n);
+
+    color-scheme: light;
+}

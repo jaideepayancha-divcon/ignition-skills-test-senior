@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "uuid": "f1c19ca1-1066-4bb3-bcf0-004d2c263bfc",
+      "username": "admin",
+      "schedule": "Always",
+      "password": "[0C1C66F7]046cbad3bf32fcd35dd8158ff21aba27ea6fbb3f042e042bd3e0d4e1dd7a95c0",
+      "passwordDate": "20261218.152750239+0000",
+      "passwordHistory": [],
+      "createdDate": "20261218.152750238+0000",
+      "lastModifiedDate": "20261218.152750238+0000",
+      "roles": [
+        "d0afd8cb-c3ec-436e-82dc-38aa0e0b3130"
+      ],
+      "extraProps": [],
+      "scheduleAdjustments": [],
+      "contactInfos": []
+    }
+  ],
+  "roles": [
+    {
+      "uuid": "d0afd8cb-c3ec-436e-82dc-38aa0e0b3130",
+      "rolename": "Administrator",
+      "createdDate": "20261218.152750238+0000",
+      "lastModifiedDate": "20261218.152750238+0000"
+    },
+    {
+      "uuid": "cfee8d84-8f5d-4e6c-9716-b5a809d284bf",
+      "rolename": "Operator",
+      "createdDate": "20261218.160425769+0000",
+      "lastModifiedDate": "20261218.160425769+0000"
+    },
+    {
+      "uuid": "76bc48af-cac2-48e9-9ffe-ccaeb479834b",
+      "rolename": "Supervisor",
+      "createdDate": "20261218.160430884+0000",
+      "lastModifiedDate": "20261218.160430884+0000"
+    }
+  ]
+}

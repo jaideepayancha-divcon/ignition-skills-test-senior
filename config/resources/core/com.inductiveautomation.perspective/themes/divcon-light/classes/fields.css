@@ -1,0 +1,77 @@
+/* Point field (Divcon value object): small caption above, value on an underline.
+   Typical structure: column container "dc-pf" > Label "dc-pf-label" + Label "dc-pf-value".
+   State classes go on the value Label (or on the dc-pf container):
+     dc-pf-writable  purple underline, pointer, hover tint
+     dc-pf-pending   amber (write sent, not confirmed)
+     dc-pf-oor       out of range (red)
+     dc-pf-stale     stale / bad quality (purple-grey) */
+
+.psc-dc-pf { gap: 2px; }
+
+.psc-dc-pf-label {
+    font: 600 9.5px/1.3 var(--dc-sans);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--dc-t3);
+    white-space: nowrap;
+}
+
+.psc-dc-pf-value {
+    padding: 2px 2px 4px;
+    border-bottom: 1.5px solid var(--dc-line);
+    border-radius: 4px 4px 0 0;
+    font: 600 13.5px/1.3 var(--dc-mono);
+    font-variant-numeric: tabular-nums;
+    color: var(--dc-t1);
+    text-align: right;
+    justify-content: flex-end;
+    white-space: nowrap;
+}
+
+.psc-dc-pf-writable,
+.psc-dc-pf-writable .psc-dc-pf-value {
+    border-bottom: 2px solid var(--dc-field-writable);
+    cursor: pointer;
+}
+.psc-dc-pf-writable:hover,
+.psc-dc-pf-writable .psc-dc-pf-value:hover { background: var(--dc-brand-soft); }
+
+.psc-dc-pf-pending,
+.psc-dc-pf-pending .psc-dc-pf-value {
+    border-bottom-color: var(--dc-field-pending);
+    color: var(--dc-field-pending);
+}
+.psc-dc-pf-oor,
+.psc-dc-pf-oor .psc-dc-pf-value {
+    border-bottom-color: var(--dc-s4);
+    color: var(--dc-s4);
+}
+.psc-dc-pf-stale,
+.psc-dc-pf-stale .psc-dc-pf-value {
+    border-bottom-color: var(--dc-s5);
+    color: var(--dc-s5);
+}
+
+/* Large writable setpoint (system control cards) */
+.psc-dc-field {
+    padding: 3px 4px 4px;
+    border-bottom: 2px solid var(--dc-field-writable);
+    border-radius: 3px 3px 0 0;
+    font: 700 17px/1.2 var(--dc-mono);
+    color: var(--dc-t1);
+    cursor: pointer;
+}
+.psc-dc-field:hover { background: var(--dc-brand-soft); }
+.psc-dc-field-pending {
+    border-bottom-color: var(--dc-field-pending);
+    color: var(--dc-field-pending);
+}
+
+/* 3-up readout cell (V / A / kW) */
+.psc-dc-tri-cell {
+    background: var(--dc-panel);
+    padding: 11px 8px;
+    text-align: center;
+    justify-content: center;
+}
+.psc-dc-tri { background: var(--dc-line-soft); gap: 1px; border-top: 1px solid var(--dc-line-soft); }

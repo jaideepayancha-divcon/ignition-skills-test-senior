@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "stop.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-12-18T15:28:00Z"
+    },
+    "size": 451,
+    "lastModificationSignature": "e0c1aa30daf9d316c16fe286ac061e4e43f19d5a5732f6074dce66b3a0ecb4a8",
+    "height": 16
+  }
+}

@@ -1,0 +1,153 @@
+/* Controls: buttons, segmented toggle, inputs, toggle switch.
+   Button classes go on the Button component. !important is used where the stock
+   ia_button styles would otherwise win. */
+
+.psc-dc-btn {
+    height: 34px;
+    padding: 0 14px !important;
+    gap: 7px;
+    border-radius: var(--dc-r-btn) !important;
+    border: 1px solid var(--dc-line) !important;
+    background: var(--dc-panel) !important;
+    color: var(--dc-t1) !important;
+    fill: var(--dc-t1) !important;
+    font: 500 12.5px/1 var(--dc-sans) !important;
+    white-space: nowrap;
+    box-shadow: none !important;
+    transition: background-color 0.15s, border-color 0.15s, transform 0.1s;
+}
+.psc-dc-btn:hover  { background: var(--dc-hover) !important; }
+.psc-dc-btn:active { transform: translateY(1px); }
+
+.psc-dc-btn-primary {
+    background: var(--dc-brand-grad) !important;
+    border-color: transparent !important;
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+    box-shadow: var(--dc-brand-glow) !important;
+}
+.psc-dc-btn-primary:hover { background: var(--dc-brand-grad) !important; filter: brightness(1.08); }
+
+.psc-dc-btn-sm {
+    height: 28px;
+    padding: 0 10px !important;
+    font-size: 11.5px !important;
+    border-radius: 8px !important;
+}
+.psc-dc-btn-ghost {
+    background: transparent !important;
+    border-color: transparent !important;
+    color: var(--dc-t2) !important;
+    fill: var(--dc-t2) !important;
+}
+.psc-dc-btn-ghost:hover { background: var(--dc-hover) !important; color: var(--dc-t1) !important; }
+.psc-dc-btn-ok  { color: var(--dc-s1) !important; fill: var(--dc-s1) !important; }
+.psc-dc-btn-bad { color: var(--dc-s4) !important; fill: var(--dc-s4) !important; }
+.psc-dc-btn-danger {
+    background: var(--dc-s4) !important;
+    border-color: transparent !important;
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+}
+
+/* Square icon button (36 x 36) */
+.psc-dc-icon-btn {
+    border-radius: 10px !important;
+    border: 1px solid var(--dc-line) !important;
+    background: var(--dc-panel-2) !important;
+    color: var(--dc-t2) !important;
+    fill: var(--dc-t2) !important;
+    padding: 0 !important;
+    cursor: pointer;
+}
+.psc-dc-icon-btn:hover { color: var(--dc-t1) !important; fill: var(--dc-t1) !important; }
+
+/* Segmented toggle: container + items (Labels or Buttons) */
+.psc-dc-seg {
+    padding: 3px;
+    gap: 2px;
+    border-radius: 10px;
+    background: var(--dc-panel-2);
+    border: 1px solid var(--dc-line);
+}
+.psc-dc-seg-item {
+    padding: 5px 12px !important;
+    border-radius: 7px !important;
+    border: 0 !important;
+    background: transparent !important;
+    color: var(--dc-t2) !important;
+    fill: var(--dc-t2) !important;
+    font: 500 12px/1.2 var(--dc-sans) !important;
+    box-shadow: none !important;
+    cursor: pointer;
+    justify-content: center;
+    white-space: nowrap;
+}
+.psc-dc-seg-item:hover { color: var(--dc-t1) !important; }
+.psc-dc-seg-on {
+    background: var(--dc-panel) !important;
+    color: var(--dc-t1) !important;
+    fill: var(--dc-t1) !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25) !important;
+}
+.psc-dc-seg-on-brand {
+    background: var(--dc-brand-grad) !important;
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+}
+.psc-dc-seg-on-go {
+    background: var(--dc-s1-bg) !important;
+    color: var(--dc-s1) !important;
+    fill: var(--dc-s1) !important;
+}
+
+/* Inputs: Text Field, Numeric Entry, Dropdown, Date Time Input */
+.psc-dc-input {
+    border-radius: 9px !important;
+    border: 1px solid var(--dc-line) !important;
+    background: var(--dc-panel-2) !important;
+    color: var(--dc-t1) !important;
+    font: 400 12.5px var(--dc-sans) !important;
+    padding: 0 11px;
+    outline: 0;
+}
+.psc-dc-input:focus,
+.psc-dc-input:focus-within { border-color: var(--dc-brand-2) !important; }
+.psc-dc-input-lg {
+    border-radius: 10px !important;
+    border: 1px solid var(--dc-line) !important;
+    background: var(--dc-panel-2) !important;
+    color: var(--dc-t1) !important;
+    font: 700 18px var(--dc-mono) !important;
+    padding: 0 14px;
+}
+.psc-dc-input-lg:focus,
+.psc-dc-input-lg:focus-within { border-color: var(--dc-brand-2) !important; }
+
+/* Search box container (icon + text field inside) */
+.psc-dc-search {
+    gap: 8px;
+    padding: 0 12px;
+    border-radius: 10px;
+    border: 1px solid var(--dc-line);
+    background: var(--dc-panel-2);
+    color: var(--dc-t3);
+    fill: var(--dc-t3);
+}
+
+/* Pager buttons */
+.psc-dc-page-btn {
+    min-width: 30px;
+    height: 28px;
+    padding: 0 9px !important;
+    border-radius: 8px !important;
+    border: 1px solid var(--dc-line) !important;
+    background: var(--dc-panel) !important;
+    color: var(--dc-t2) !important;
+    font: 400 11.5px var(--dc-sans) !important;
+}
+.psc-dc-page-btn-on {
+    background: var(--dc-brand-grad) !important;
+    border-color: transparent !important;
+    color: #FFFFFF !important;
+}

@@ -1,0 +1,34 @@
+{
+  "scope": "G",
+  "description": "Divcon Core HMI light theme for Perspective. Extends light.",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json",
+    "fonts.css",
+    "globals.css",
+    "index.css",
+    "variables.css",
+    "classes/bar.css",
+    "classes/controls.css",
+    "classes/fields.css",
+    "classes/nav.css",
+    "classes/overlay.css",
+    "classes/surfaces.css",
+    "classes/table.css",
+    "classes/text.css",
+    "classes/tone.css",
+    "fonts/Inter-Bold.woff",
+    "fonts/Inter-Medium.woff",
+    "fonts/Inter-Regular.woff",
+    "fonts/Inter-SemiBold.woff",
+    "fonts/OFL.txt"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-11-18T20:45:00Z"
+    }
+  }
+}

@@ -41,14 +41,7 @@ interview-answer-key.md     INTERVIEWER ONLY: list of planted faults and fixes
    ```
 3. Open the gateway at <http://localhost:9088> (container port 8088) and sign in with the admin credentials from `.env`.
 4. The project mounts from `./projects`. If it doesn't appear, run a project scan from the gateway Config > Projects page.
-5. Create the test tags in the `[default]` provider (memory tags):
-
-   | Tag folder | Tags |
-   |------------|------|
-   | `Interview/Pump01`, `Pump02`, `Pump03` | `Speed` (Float8), `Setpoint` (Float8), `Mode` (Int4: 0 Off, 1 Auto, 2 Manual) |
-
-   Give each `Speed` tag a HiHi alarm (above value 1600, manual acknowledge), and set Pump02's `Speed` above 1600 so it starts in alarm.
-6. Launch the Perspective session for **SkillsTest** and open the **Home** page.
+5. Launch the Perspective session for **SkillsTest** and open the **Home** page.
 
 ## Running the interview
 
